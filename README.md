@@ -3,24 +3,6 @@
 A tracker of what India's state governments and the Union government did on AI in 2026. It records how far each
 step got and what evidence supports it. A Python pipeline builds the dataset, and a Streamlit dashboard reads it.
 
-![Overview page](screenshots/overview.png)
-
-**Coverage:** 346 developments in 31 states and territories, plus national action, which is kept separate. Tamil Nadu,
-Telangana, Odisha, Gujarat, Uttar Pradesh and Karnataka were searched in depth. The rest had four broad searches each,
-so their counts are lower bounds. This is not a ranking.
-
-## Read this first
-
-- **0 of 346 records have been checked by a person.** An AI assistant wrote the summaries and the labels for domain,
-  SAFL lens and stage. Every unchecked record has `human_review_required = True`.
-- **Most news articles could not be read.** Publishers block automated reading or were out of reach, so 71 articles and
-  42 official documents were read. 257 records still rest on headlines.
-- **25 records are verified** against official text. 110 rest on two or more established outlets, and 211 are pending.
-- **The organisations directory is a starting list.** 21 of its 44 entries come from web search results whose pages were not
-  opened. Each entry says how it was checked.
-- No synthetic or sample data is used anywhere.
-
-[docs/limitations.md](docs/limitations.md) has the full list of gaps.
 
 ## Run the dashboard
 
@@ -81,25 +63,3 @@ evaluation/   labelled headlines, scoring script, report
 tests/        pipeline rules, exported files, every dashboard page
 ```
 
-To add or deepen a state, edit its block in `config/settings.yaml` (remove `light: true` for the full set of searches) and
-collect again. The map, menus and downloads pick it up.
-
-## Tests
-
-```bash
-python -m unittest discover tests
-```
-
-## Put it online
-
-1. Sign in at [share.streamlit.io](https://share.streamlit.io) with the GitHub account that owns this repository.
-2. Choose the repository and branch, and set the main file to `app.py`.
-3. Deploy. No secrets are needed.
-
-## More
-
-[Methodology](docs/methodology.md) · [Data dictionary](docs/data_dictionary.md) · [Why these sources and states](docs/collection_rationale.md) ·
-[Limitations](docs/limitations.md) · [Evaluation](evaluation/evaluation_report.md)
-
-State outlines come from [@svg-maps/india](https://www.npmjs.com/package/@svg-maps/india) (CC BY 4.0). Headings use
-Libre Baskerville (SIL Open Font License, in `static/`).
