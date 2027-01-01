@@ -1,0 +1,30 @@
+{
+ "built": "2027-01-01",
+ "collected": "2027-01-01",
+ "discovered": 11809,
+ "in_scope": 1661,
+ "events": 346,
+ "linked_articles": 936,
+ "pending_groups": 450,
+ "rejected": {
+  "no_ai_term": 7575,
+  "state_not_in_headline": 1297,
+  "no_government_actor": 585,
+  "no_concrete_action": 474,
+  "commentary_or_noise": 93,
+  "central_or_private_body": 65,
+  "several_states": 28,
+  "outside_window": 16,
+  "punjab_in_pakistan": 14,
+  "other_state": 1
+ },
+ "dedupe": {
+  "precision": 0.959,
+  "recall": 0.57,
+  "auto_groups": 907
+ },
+ "official_read": 42,
+ "news_read": 71,
+ "events_with_text": 89,
+ "human_verified": 0
+}
