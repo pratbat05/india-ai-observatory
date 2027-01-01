@@ -1,0 +1,8 @@
+streamlit>=1.50
+plotly>=6
+pandas>=2.2
+pydantic>=2
+requests
+beautifulsoup4
+pymupdf
+pyyaml
