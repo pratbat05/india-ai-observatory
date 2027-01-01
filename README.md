@@ -1,20 +1,23 @@
 # India AI Policy Observatory
 
-A tracker of what six Indian state governments and the Union government did on AI in 2026. It records how far each
+A tracker of what India's state governments and the Union government did on AI in 2026. It records how far each
 step got and what evidence supports it. A Python pipeline builds the dataset, and a Streamlit dashboard reads it.
 
 ![Overview page](screenshots/overview.png)
 
-**States:** Tamil Nadu, Telangana, Odisha, Gujarat, Uttar Pradesh and Karnataka. National action is kept separate.
-This is a chosen sample, not a ranking.
+**Coverage:** 346 developments in 31 states and territories, plus national action, which is kept separate. Tamil Nadu,
+Telangana, Odisha, Gujarat, Uttar Pradesh and Karnataka were searched in depth. The rest had four broad searches each,
+so their counts are lower bounds. This is not a ranking.
 
 ## Read this first
 
-- **0 of 235 records have been checked by a person.** An AI assistant wrote the summaries and the labels for domain,
+- **0 of 346 records have been checked by a person.** An AI assistant wrote the summaries and the labels for domain,
   SAFL lens and stage. Every unchecked record has `human_review_required = True`.
-- **Most news articles could not be read.** Publishers block automated reading or were out of reach, so 48 articles and
-  37 official documents were read. 171 records still rest on headlines.
-- **22 records are verified** against official text. 79 rest on two or more established outlets, and 134 are pending.
+- **Most news articles could not be read.** Publishers block automated reading or were out of reach, so 71 articles and
+  42 official documents were read. 257 records still rest on headlines.
+- **25 records are verified** against official text. 110 rest on two or more established outlets, and 211 are pending.
+- **The organisations directory is a starting list.** 21 of its 44 entries come from web search results whose pages were not
+  opened. Each entry says how it was checked.
 - No synthetic or sample data is used anywhere.
 
 [docs/limitations.md](docs/limitations.md) has the full list of gaps.
@@ -30,8 +33,9 @@ streamlit run app.py
 
 ## Download the data
 
-The Download page exports developments, news articles or organisations as CSV: everything, one place, or any
-combination of filters. The same files are in `data/`.
+Open "Data and method" on the site. Filter by state, theme and month, or open "More filters", then download exactly those
+rows as CSV. A second button downloads the full dataset. Rows can be developments, news articles or organisations.
+The same files are in `data/`.
 
 ## Rebuild the data
 
@@ -63,22 +67,22 @@ streamlit run review.py
 It shows one record at a time, highest significance first, with its sources. Confirm, edit or reject it, then press
 "Rebuild the dataset". Run this on your own machine only, because it edits `data/annotations.csv`.
 
-`data/processed/pending.csv` lists 233 groups of reports that passed the filter but are not records yet.
+`data/processed/pending.csv` lists 450 groups of reports that passed the filter but are not records yet.
 
 ## How it fits together
 
 ```
 config/       scope, queries, sources, known organisations
 pipeline/     discovery -> parse -> filter -> extract_events -> verify -> classify, score, evidence -> export
-data/         annotations.csv (edited by hand) and the four exported CSVs
-dashboard/    one file per page, plus shared charts and filters
+data/         annotations.csv and organisations.csv (edited by hand) and the four exported CSVs
+dashboard/    pages/, the views they switch between, and shared charts and filters
 review.py     local tool for checking records
 evaluation/   labelled headlines, scoring script, report
 tests/        pipeline rules, exported files, every dashboard page
 ```
 
-To add a state, add it to `config/settings.yaml` and collect again. Its map label goes in `dashboard/components/charts.py`,
-and its name in `dashboard/components/data.py`.
+To add or deepen a state, edit its block in `config/settings.yaml` (remove `light: true` for the full set of searches) and
+collect again. The map, menus and downloads pick it up.
 
 ## Tests
 
@@ -97,4 +101,5 @@ python -m unittest discover tests
 [Methodology](docs/methodology.md) · [Data dictionary](docs/data_dictionary.md) · [Why these sources and states](docs/collection_rationale.md) ·
 [Limitations](docs/limitations.md) · [Evaluation](evaluation/evaluation_report.md)
 
-State outlines come from [@svg-maps/india](https://www.npmjs.com/package/@svg-maps/india) (CC BY 4.0).
+State outlines come from [@svg-maps/india](https://www.npmjs.com/package/@svg-maps/india) (CC BY 4.0). Headings use
+Libre Baskerville (SIL Open Font License, in `static/`).

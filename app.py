@@ -6,10 +6,7 @@ P = "dashboard/pages/"
 st.navigation([
     st.Page(P + "overview.py", title="Overview", default=True),
     st.Page(P + "developments.py", title="Developments"),
-    st.Page(P + "states.py", title="Compare states"),
-    st.Page(P + "domains.py", title="Domains"),
-    st.Page(P + "stakeholders.py", title="Institutions"),
-    st.Page(P + "timeline.py", title="Timeline"),
-    st.Page(P + "data.py", title="Download"),
-    st.Page(P + "methodology.py", title="Method"),
+    st.Page(P + "compare.py", title="Compare"),
+    st.Page(P + "stakeholders.py", title="Who's involved"),
+    st.Page(P + "data.py", title="Data and method"),
 ], position="top").run()
