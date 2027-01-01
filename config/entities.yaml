@@ -1,0 +1,86 @@
+# Organisations recognised in headlines. Only names that appear in a source are linked to an event.
+# name: {type, match (regex, default = name), role (default depends on the event)}
+Google: {type: Private company}
+Anthropic: {type: Private company}
+OpenAI: {type: Private company, match: 'Open ?AI'}
+Meta: {type: Private company, match: '\bMeta\b'}
+Microsoft: {type: Private company}
+Amazon: {type: Private company, match: '\bAmazon\b|\bAWS\b'}
+IBM: {type: Private company}
+Adani Group: {type: Private company, match: '\bAdani\b'}
+Reliance Industries: {type: Private company, match: '\bReliance\b'}
+HCLTech: {type: Private company, match: 'HCL ?Tech'}
+Tata Consultancy Services: {type: Private company, match: '\bTCS\b|Tata Consultancy'}
+L&T Vyoma: {type: Private company, match: 'L&T Vyoma'}
+KP Group: {type: Private company}
+Blue Cloud: {type: Private company}
+NEC India: {type: Private company}
+Kyndryl: {type: Private company}
+Intel India: {type: Private company, match: 'Intel India'}
+Coursera: {type: Private company}
+AstraZeneca: {type: Private company}
+Pega: {type: Private company, match: '\bPega\b'}
+AM Green Group: {type: Private company, match: '\bAM G(reen|roup)'}
+DPIFS Solutions: {type: Private company, match: 'DPIFS'}
+TryfactaConnex: {type: Private company}
+GScale: {type: Private company}
+InMobi: {type: Private company}
+GWC Data.AI: {type: Private company, match: 'GWC'}
+Blaize: {type: Private company}
+Volt JV: {type: Private company, match: 'Volt JV'}
+ElevenLabs: {type: Startup}
+Sarvam AI: {type: Startup, match: 'Sarvam'}
+Puch AI: {type: Startup, match: 'Puch'}
+Gnani AI: {type: Startup, match: 'Gnani'}
+Equal AI: {type: Startup}
+Avataar: {type: Startup}
+Chariot: {type: Startup, match: 'Chariot'}
+NASSCOM: {type: Industry association, match: '(?i)nasscom'}
+1M1B Foundation: {type: Civil society, match: '1M1B'}
+DIL-India: {type: Other}
+AIRAWAT: {type: Research institution}
+IAIRO: {type: Research institution}
+IIIT Bangalore: {type: University, match: 'IIIT[- ]Bangalore'}
+IIM Ahmedabad: {type: University}
+Lucknow University: {type: University}
+Deakin University: {type: University}
+AKTU: {type: University}
+NLSIU: {type: University}
+LD College of Engineering: {type: University}
+Dubai CommerCity: {type: International organisation}
+Aikam: {type: State government, role: Implementing body}
+T-Hub: {type: State government, role: Implementing body}
+KEONICS: {type: State government, match: '(?i)keonics', role: Implementing body}
+UPDESCO: {type: State government, match: 'UPDESC', role: Implementing body}
+Invest UP: {type: State government, role: Implementing body}
+Gujarat Police: {type: State government, role: Implementing body}
+Telangana Police: {type: State government, match: 'Telangana Police|Hyderabad Police|Panjagutta Police', role: Implementing body}
+Gujarat High Court: {type: Judiciary, match: 'Gujarat (High Court|HC)', role: Adjudicator}
+Knowledge Consortium of Gujarat: {type: State government, role: Implementing body}
+MeitY: {type: Union government, match: '(?i)meity'}
+IndiaAI Mission: {type: Union government, match: 'India ?AI'}
+BHASHINI: {type: Union government, match: '(?i)bhashini'}
+NITI Aayog: {type: Union government}
+NIELIT: {type: Union government}
+Ministry of AYUSH: {type: Union government, match: 'AYUSH'}
+ICMR: {type: Research institution}
+RBI: {type: Regulatory body, match: '\bRBI\b', role: Regulator}
+SEBI: {type: Regulatory body, match: '(?i)\bsebi\b', role: Regulator}
+TRAI: {type: Regulatory body, match: '(?i)\btrai\b', role: Regulator}
+IRDAI: {type: Regulatory body, role: Regulator}
+NFRA: {type: Regulatory body, role: Regulator}
+Parliament of India: {type: Union government, match: '\bParliament panel\b', role: Oversight}
+Wadhwani AI: {type: Civil society, match: 'Wadhwani AI'}
+Gates Foundation: {type: Civil society, match: 'Gates Foundation'}
+SAS: {type: Private company, match: '\bSAS\b'}
+CtrlS: {type: Private company}
+ConveGenius: {type: Private company}
+Modern Data Company: {type: Private company}
+Solstice Data: {type: Private company, match: 'Solstice'}
+RailTel: {type: Union government, match: 'RailTel', role: Implementing body}
+IIT Madras: {type: University}
+Rashtriya Raksha University: {type: University}
+Punjab Police: {type: State government, role: Implementing body}
+Rajasthan Police: {type: State government, role: Implementing body}
+Jharkhand Police: {type: State government, role: Implementing body}
+Jharkhand High Court: {type: Judiciary, role: Adjudicator}
