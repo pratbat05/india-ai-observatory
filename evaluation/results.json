@@ -1,0 +1,48 @@
+{
+ "headlines": 40,
+ "true_positive": 20,
+ "false_positive": 0,
+ "false_negative": 6,
+ "true_negative": 14,
+ "precision": 1.0,
+ "recall": 0.77,
+ "state_correct": "20/20",
+ "domain_agrees_with_record": "13/14",
+ "dedupe": {
+  "precision": 0.959,
+  "recall": 0.57,
+  "auto_groups": 907
+ },
+ "misses": [
+  {
+   "headline": "Tamil Nadu: AI-enabled e-Sevai 2.0 to bring 1,000 services under one platform",
+   "expected": "Tamil Nadu",
+   "got": "out (no_government_actor)"
+  },
+  {
+   "headline": "Telangana Deploys AI in Emergency Response System",
+   "expected": "Telangana",
+   "got": "out (no_government_actor)"
+  },
+  {
+   "headline": "Bengaluru firm to help in AI training at Karnataka colleges",
+   "expected": "Karnataka",
+   "got": "out (no_government_actor)"
+  },
+  {
+   "headline": "One Lakh Students to Get Free AI, Cloud Computing Training: Sridhar Babu",
+   "expected": "Telangana",
+   "got": "out (state_not_in_headline)"
+  },
+  {
+   "headline": "Jagannath Rath Yatra: Puri Bets On AI Cameras, Drones And Senior IPS Officers For Trinity's Chariot Festival This Year",
+   "expected": "Odisha",
+   "got": "out (state_not_in_headline)"
+  },
+  {
+   "headline": "India tests homegrown AI for translation of Parliament proceedings",
+   "expected": "Union",
+   "got": "out (no_concrete_action)"
+  }
+ ]
+}
