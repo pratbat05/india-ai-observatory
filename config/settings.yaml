@@ -1,0 +1,67 @@
+# Scope, providers and scoring weights. Adding a state means adding a block here
+# and its queries are generated automatically.
+window: {start: 2026-01-01, end: 2026-12-31}
+
+# Short aliases (3 letters or fewer) match in capitals only.
+states:
+  Tamil Nadu: {code: TN, map_id: tn, aliases: [Tamil Nadu, Tamilnadu, Tamil-Nadu, TN, T.N., Chennai, Coimbatore]}
+  Telangana: {code: TG, map_id: tg, aliases: [Telangana, Hyderabad, Revanth Reddy, T-Hub]}
+  Odisha: {code: OD, map_id: or, aliases: [Odisha, Orissa, Bhubaneswar, Cuttack, Majhi]}
+  Gujarat: {code: GJ, map_id: gj, aliases: [Gujarat, Gandhinagar, Ahmedabad, Vadodara, Surat, GIFT City, Bhupendra Patel]}
+  Uttar Pradesh: {code: UP, map_id: up, aliases: [Uttar Pradesh, Uttar-Pradesh, UP, U.P., Lucknow, Noida, Yogi Adityanath, CM Yogi]}
+  Karnataka: {code: KA, map_id: ka, aliases: [Karnataka, "K'taka", Bengaluru, Bangalore, Mysuru, Siddaramaiah, Shivakumar, Priyank Kharge, Bidadi]}
+  # Lighter coverage: two broad queries per half-year each, and only developments with a clear source.
+  Andhra Pradesh: {code: AP, map_id: "ap", light: true, aliases: [Andhra Pradesh, Andhra, AP, A.P., Visakhapatnam, Vizag, Amaravati, Chandrababu, Naidu, Lokesh]}
+  Arunachal Pradesh: {code: AR, map_id: "ar", light: true, aliases: [Arunachal, Itanagar]}
+  Assam: {code: AS, map_id: "as", light: true, aliases: [Assam, Guwahati, Himanta]}
+  Bihar: {code: BR, map_id: "br", light: true, aliases: [Bihar, Patna]}
+  Chhattisgarh: {code: CG, map_id: "ct", light: true, aliases: [Chhattisgarh, Raipur, Nava Raipur]}
+  Goa: {code: GA, map_id: "ga", light: true, aliases: [Goa, Panaji]}
+  Haryana: {code: HR, map_id: "hr", light: true, aliases: [Haryana, Gurugram, Gurgaon, Panchkula]}
+  Himachal Pradesh: {code: HP, map_id: "hp", light: true, aliases: [Himachal, Shimla]}
+  Jharkhand: {code: JH, map_id: "jh", light: true, aliases: [Jharkhand, Ranchi]}
+  Kerala: {code: KL, map_id: "kl", light: true, aliases: [Kerala, Keralam, Thiruvananthapuram, Kochi]}
+  Madhya Pradesh: {code: MP, map_id: "mp", light: true, aliases: [Madhya Pradesh, MP, M.P., Bhopal, Indore]}
+  Maharashtra: {code: MH, map_id: "mh", light: true, aliases: [Maharashtra, Mumbai, Pune, Nagpur, Fadnavis]}
+  Manipur: {code: MN, map_id: "mn", light: true, aliases: [Manipur, Imphal]}
+  Meghalaya: {code: ML, map_id: "ml", light: true, aliases: [Meghalaya, Shillong]}
+  Mizoram: {code: MZ, map_id: "mz", light: true, aliases: [Mizoram, Aizawl]}
+  Nagaland: {code: NL, map_id: "nl", light: true, aliases: [Nagaland, Kohima]}
+  Punjab: {code: PB, map_id: "pb", light: true, aliases: [Punjab, Mohali, Ludhiana]}
+  Rajasthan: {code: RJ, map_id: "rj", light: true, aliases: [Rajasthan, Jaipur]}
+  Sikkim: {code: SK, map_id: "sk", light: true, aliases: [Sikkim, Gangtok]}
+  Tripura: {code: TR, map_id: "tr", light: true, aliases: [Tripura, Agartala]}
+  Uttarakhand: {code: UK, map_id: "ut", light: true, aliases: [Uttarakhand, Dehradun]}
+  West Bengal: {code: WB, map_id: "wb", light: true, aliases: [West Bengal, Bengal, Kolkata]}
+  Delhi: {code: DL, map_id: "dl", light: true, aliases: [Delhi, Rekha Gupta]}
+  Jammu and Kashmir: {code: JK, map_id: "jk", light: true, aliases: [Jammu, Kashmir, J&K, Srinagar]}
+  Ladakh: {code: LA, map_id: "", light: true, aliases: [Ladakh]}
+  Puducherry: {code: PY, map_id: "py", light: true, aliases: [Puducherry, Pondicherry]}
+  Chandigarh: {code: CH, map_id: "ch", light: true, aliases: [Chandigarh]}
+
+# Used only when a headline names no state.
+union:
+  code: IN
+  aliases: [Centre, Union government, Union minister, Union Cabinet, Union Budget, Government of India, Govt of India,
+            Indian government, MeitY, IndiaAI, India AI Mission, India AI Governance, NITI Aayog, Vaishnaw, Jitin Prasada, RBI, SEBI, IRDAI, TRAI,
+            CERT-In, CCI, DPIIT, ICMR, AI Safety Institute, AI Governance Group, Parliament, Lok Sabha, Rajya Sabha, UGC, AICTE, CBSE, BIS, PM Modi]
+
+other_states: [Andaman, Lakshadweep, Daman, Dadra]
+
+# Punjab is also a province of Pakistan. These outlets report on that one.
+foreign_publishers: [Dawn, Daily Pakistan, Business Recorder, The Express Tribune, ProPakistani, Pakistan Observer, UrduPoint,
+                     PakWheels, TechJuice, University of the Punjab, The Nation, The News International, Pakistan Today, Geo News, Minute Mirror]
+
+collection:
+  provider: google_news      # google_news | gdelt | newsapi | gnews
+  workers: 4
+  pause_seconds: 0.5
+  gdelt_pause_seconds: 6     # GDELT answers 429 to anything faster
+  frequency: weekly          # documentation only; schedule `make collect` with cron
+
+dedupe: {window_days: 10, threshold: 0.16}
+
+scoring:
+  weights: {scale: 25, commitment: 25, capacity: 20, strategic: 15, progress: 15}
+  high: 70
+  medium: 50

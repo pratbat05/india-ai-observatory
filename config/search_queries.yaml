@@ -1,0 +1,27 @@
+# {state} is replaced with each state's name. Google News returns about 100 items
+# at most per query, so queries are sliced by theme and by quarter.
+state_template: '"{state}" government (AI OR "artificial intelligence") {theme}'
+state_themes:
+  policy: '(policy OR mission OR roadmap OR strategy)'
+  institution: '("centre of excellence" OR "task force" OR committee OR "AI city" OR university)'
+  mou: '(MoU OR partnership OR agreement OR signs)'
+  deployment: '(police OR health OR agriculture OR farmers OR schools OR governance)'
+  budget: '(budget OR crore OR allocation)'
+  regulation: '(regulation OR ethics OR guidelines OR bill OR deepfake)'
+light_themes:
+  policy: '(policy OR mission OR cabinet OR "centre of excellence" OR committee OR university)'
+  action: '(MoU OR launches OR crore OR police OR health OR schools OR farmers)'
+half_years: [[2026-01-01, 2026-07-01], [2026-07-01, 2027-01-01]]
+union_queries:
+  policy: 'MeitY (AI OR "artificial intelligence") (policy OR guidelines OR law OR regulation)'
+  mission: '"IndiaAI Mission" (compute OR GPU OR crore OR launches OR approves)'
+  safety: 'India "AI Safety Institute" OR "AI governance guidelines" OR "AI red teaming" OR "AI audit"'
+  regulators: '(RBI OR SEBI OR IRDAI OR TRAI OR CCI OR "CERT-In") (AI OR "artificial intelligence") (framework OR guidelines OR report)'
+  content: 'India (deepfake OR "synthetically generated") (rules OR labelling OR government OR bill)'
+  economy: 'India government AI (jobs OR labour OR workforce OR economy) (report OR NITI OR ministry)'
+official_queries:
+  pib_ai: 'site:pib.gov.in "artificial intelligence"'
+  pib_mission: 'site:pib.gov.in IndiaAI'
+  pib_safety: 'site:pib.gov.in AI (safety OR governance OR guidelines OR responsible)'
+  pib_states: 'site:pib.gov.in AI (Odisha OR Gujarat OR Telangana OR Karnataka OR "Tamil Nadu" OR "Uttar Pradesh")'
+quarters: [[2026-01-01, 2026-04-01], [2026-04-01, 2026-07-01], [2026-07-01, 2026-10-01], [2026-10-01, 2027-01-01]]

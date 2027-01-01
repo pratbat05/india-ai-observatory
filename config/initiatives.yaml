@@ -1,0 +1,19 @@
+# Threads that appear in more than one event, so a reader can follow one from announcement onward.
+Karnataka AI University: {state: Karnataka, match: 'AI [Uu]niversity'}
+Karnataka school AI curriculum: {state: Karnataka, match: 'Class 6|Classes 9|Class 9|Class 3'}
+Karnataka and Anthropic: {state: Karnataka, match: 'Anthropic'}
+Karnataka and ElevenLabs: {state: Karnataka, match: 'ElevenLabs'}
+Karnataka responsible AI policy: {state: Karnataka, match: '(?i)responsible AI'}
+UP AI Mission: {state: Uttar Pradesh, match: 'AI Mission|Artificial Intelligence Mission'}
+UP and Puch AI: {state: Uttar Pradesh, match: 'Puch AI'}
+UP robotics and AI park: {state: Uttar Pradesh, match: 'robotics and AI'}
+Telangana Dial 112: {state: Telangana, match: 'Dial 112'}
+Odisha and Sarvam AI: {state: Odisha, match: 'Sarvam'}
+Gujarat AI training mission: {state: Gujarat, match: '5 lakh'}
+Bharat-VISTAAR: {state: Union, match: 'VISTAAR'}
+RBI rules on AI models: {state: Union, match: 'RBI (proposed|finalised|issued|said it would frame)'}
+National AI regulation: {state: Union, match: 'dedicated AI law|consultation paper'}
+TRAI guidelines on AI in telecom: {state: Union, match: "draft guidelines on responsible AI|draft AI guidelines"}
+IndiaAI compute: {state: Union, match: 'AI Mission 2.0|compute support'}
+Rules on AI-generated content: {state: Union, match: 'AI-generated content'}
+Telangana green skills and AI centre: {state: Telangana, match: '(?i)green skills and applied AI centre'}
