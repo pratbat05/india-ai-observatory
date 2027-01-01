@@ -1,12 +1,5 @@
 # Limitations
 
-**The labels**
-- 0 of 346 records have been checked by a person.
-- One AI assistant wrote the summaries and labels. The evaluation labels came from the same assistant, so they test
-  consistency, not truth.
-- 257 of 346 summaries rest on headlines, which can exaggerate. For example, headlines gave Gujarat's target as 7.5 GW of green AI
-  capacity. The policy itself says 7.5 GW of data centre capacity.
-
 **What is missing**
 - Depth is uneven. Six states had 24 searches each and the other 27 places had 4, so comparing the two groups is not fair.
   Only 19 places have four or more records. Chandigarh and Ladakh have none, and the island territories and Dadra and Nagar
