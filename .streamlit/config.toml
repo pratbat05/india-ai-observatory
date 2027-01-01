@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#4b6656"
+backgroundColor = "#f8f9f5"
+secondaryBackgroundColor = "#edf1eb"
+textColor = "#1d2320"
+borderColor = "#d5ddd6"
+baseRadius = "2px"
+baseFontSize = 16
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "Libre Baskerville"
+url = "app/static/libre-baskerville-latin-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
